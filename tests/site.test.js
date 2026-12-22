@@ -257,3 +257,19 @@ test('public resume text keeps contact email-only', async () => {
     expect(text).not.toMatch(/\(?\b\d{3}\)?[ .-]\d{3}[ .-]\d{4}\b/);
   }
 });
+
+test('public professional surfaces agree on released apps and education', async () => {
+  const prepAI = 'https://apps.apple.com/us/app/prepai-health-tracker/id6782733134';
+  const timer = 'https://apps.apple.com/us/app/pushup-timer-pro/id1664672788';
+  for (const file of ['index.html', 'index.md', 'llms.txt', 'README.md', 'Jons_Resume.docx.txt']) {
+    const text = await readFile(new URL(`../${file}`, import.meta.url), 'utf8');
+    expect(text).toContain(prepAI);
+    expect(text).toContain(timer);
+    expect(text).not.toMatch(/Miami Beach|Release in progress|release is in progress|2019[–-]2023|id1477282248|https:\/\/reelagree\.com/);
+  }
+  for (const file of ['index.html', 'index.md', 'README.md', 'Jons_Resume.docx.txt']) {
+    const text = await readFile(new URL(`../${file}`, import.meta.url), 'utf8');
+    expect(text).toContain('2021–2024');
+    expect(text).toContain('May 5, 2024');
+  }
+});

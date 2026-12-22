@@ -3,12 +3,12 @@ title: Jonathan Gan — React Native & Mobile Engineer
 description: Mobile engineer shipping production iOS, Android, and watchOS products with on-device AI, native camera integrations, Swift, Kotlin, and Expo.
 canonical_url: https://jongan.com/
 md_url: https://jongan.com/index.md
-last_updated: 2026-08-23
+last_updated: 2026-12-22
 ---
 
 # Jonathan Gan — React Native & Mobile Engineer
 
-Jonathan Gan is a Miami Beach–based mobile engineer with 7+ years in software and 5+ years shipping production React Native systems across iOS, Android, and watchOS. He builds apps around on-device AI, camera and hardware integrations, and offline-first architectures for fintech, healthcare, and consumer products.
+Jonathan Gan is a Florida-based mobile engineer working in React Native, Expo, TypeScript, Kotlin, and Swift, with published iOS and watchOS apps. He builds apps around on-device AI, camera and hardware integrations, and offline-first architectures for fintech, healthcare, and consumer products.
 
 Jonathan owns delivery end to end: architecture, React Native and Expo implementation, native Swift and Kotlin modules, backend delivery, CI/CD, App Store release engineering, and post-launch iteration.
 
@@ -38,7 +38,7 @@ Shipped React and enterprise solutions for Syngenta Digital, including responsiv
 
 Built mobile and web features for a Bitcoin ATM platform, including real-time transaction-state interfaces and wallet functionality.
 
-Earlier work includes Accusoft, BlockSpaces, and mentoring more than 30 students at theCoderSchool. Jonathan earned a B.S. in Information Science from the University of South Florida.
+Earlier work includes Accusoft, BlockSpaces, and mentoring more than 30 students at theCoderSchool. Jonathan attended the University of South Florida in 2021–2024 and earned a B.S. in Information Science on May 5, 2024.
 
 ## Selected work
 
@@ -46,13 +46,13 @@ Earlier work includes Accusoft, BlockSpaces, and mentoring more than 30 students
 
 An MIT-licensed Expo native module for Sony camera live view and remote capture over PTP. Jonathan is the sole author and maintainer of the Kotlin and Swift bridge. The experimental 0.x package is published on [npm](https://www.npmjs.com/package/expo-sony-camera).
 
-### [ReelAgree](https://reelagree.com)
+### ReelAgree
 
-A live movie-night planning web app with blind group voting and server-authoritative consensus, built from an Expo codebase targeting web, iOS, and Android.
+A movie-night planning case study with blind group voting and server-authoritative consensus, built from an Expo codebase targeting web, iOS, and Android.
 
-### [PrepAI](https://prepaihq.com)
+### [PrepAI Health Tracker](https://apps.apple.com/us/app/prepai-health-tracker/id6782733134)
 
-A private iPhone health intelligence app with on-device AI, clinical knowledge logic, HealthKit ingestion, local health-record storage, and offline core tracking. Jonathan is the founder and lead mobile architect; the iPhone release is in progress.
+A published, local-first iPhone app for tracking meals and workouts, with Apple Health sync. Jonathan is the founder and lead mobile architect.
 
 ### [ListingOS](https://listingos.expo.app/)
 

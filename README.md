@@ -1,7 +1,7 @@
 # Jonathan Gan
 **React Native & Mobile Engineer**
 
-Miami Beach, FL 33141 | [jongan.engineering@outlook.com](mailto:jongan.engineering@outlook.com)  
+Florida · U.S. remote | [jongan.engineering@outlook.com](mailto:jongan.engineering@outlook.com)
 [GitHub](https://github.com/jongan69) | [Portfolio](https://jongan.com) | [LinkedIn](https://linkedin.com/in/jongan69) | [Medium](https://medium.com/@jonngan) | [YouTube](https://www.youtube.com/@jonngan)
 
 ---
@@ -99,7 +99,7 @@ Built React components for document-processing SaaS products. Implemented secure
 
 ## Featured Projects & Open Source
 
-### [PushUp Timer Pro](https://apps.apple.com/us/app/pushup-timer-pro/id1477282248) — Apple App Store (watchOS)
+### [PushUp Timer Pro](https://apps.apple.com/us/app/pushup-timer-pro/id1664672788) — Apple App Store (watchOS)
 **Owner | Published since Jan 2023**
 
 Built a watchOS workout timer app end-to-end, including HealthKit integration, one-handed user interactions, App Store review preparation, provisioning, and release maintenance.
@@ -108,19 +108,15 @@ Built a watchOS workout timer app end-to-end, including HealthKit integration, o
 - Custom watchOS UI for one-handed operation
 - Production release & maintenance
 
-### [PrepAI](https://prepaihq.com) — Offline Health Intelligence
-**Founder / Lead Mobile Architect | App Store**
+### [PrepAI Health Tracker](https://apps.apple.com/us/app/prepai-health-tracker/id6782733134) — iPhone app
+**Founder / Lead Mobile Architect | Published on the App Store**
 
-Developed privacy-first iOS app where all inference is on-device with no cloud dependency or account requirement; integrated HealthKit and local clinical knowledge logic.
+Built a local-first app for meal and workout tracking and Apple Health sync.
 
-- On-device AI with Llama 3.2 inference
-- HealthKit integration for fitness tracking
-- Privacy-first, offline-first architecture
-
-### [ReelAgree](https://reelagree.com) — Private Movie Discovery & Consensus
+### ReelAgree — Private Movie Discovery & Consensus
 **Lead Mobile Engineer | Web, iOS, Android**
 
-Private movie and TV discovery app for blind group voting, server-authoritative consensus, and movie-night planning across public web, iOS, and Android.
+Private movie and TV discovery app for blind group voting, server-authoritative consensus, and movie-night planning built with Expo for web, iOS, and Android.
 
 - Cross-platform Expo app (SDK 57)
 - Real-time voting and consensus logic
@@ -168,7 +164,7 @@ Privacy-first decentralized dating app on Nostr with Tinder-quality UX and end-t
 ## Education
 
 **University of South Florida**  
-B.S. Information Science | 2019–2023
+B.S. Information Science | 2021–2024 | Degree awarded May 5, 2024
 
 ---
 
