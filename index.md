@@ -54,9 +54,9 @@ A movie-night planning case study with blind group voting and server-authoritati
 
 A published, local-first iPhone app for tracking meals and workouts, with Apple Health sync. Jonathan is the founder and lead mobile architect.
 
-### [ListingOS](https://listingos.expo.app/)
+### ListingOS — archived seller workflow case study
 
-A public camera-first AI seller demo that turns product photos into review-ready eBay listing drafts with comparable-backed pricing. Jonathan is the sole developer of the Expo application and Cloudflare backend.
+An earlier camera-first seller-agent prototype that turned product photos into review-ready eBay drafts with comparable-backed pricing. [Archived source](https://github.com/jongan69/ListingOS-AI). The [current ListingOS Marketplace](https://listingos.expo.app/) is a separate product from this prototype.
 
 ### [PushUp Timer Pro](https://apps.apple.com/us/app/pushup-timer-pro/id1664672788)
 
@@ -65,6 +65,14 @@ A published watchOS workout timer with one-handed interactions and HealthKit int
 ### [YouTubeResearchAI](https://jongan.com/YouTubeResearchAI/) and [OpenDating Mobile](https://jongan.com/opendating-mobile/)
 
 YouTubeResearchAI turns video URLs into citation-oriented research reports. OpenDating Mobile is a privacy-first decentralized dating application on Nostr with end-to-end encrypted messaging.
+
+## Current public open-source work
+
+- [PocketRoar Wired](https://github.com/jongan69/pocketroar-wired): Android USB camera streaming, engineering alpha. Short Sony A6700-to-Kick playback verified; release qualification remains incomplete.
+- [ClipCaptionAI](https://github.com/jongan69/ClipCaptionAI): Rust-based local clipping, transcription, captions and editable timeline handoff.
+- [MobileProof](https://github.com/jongan69/mobileproof): Auditable React Native local smoke and end-to-end verification.
+- [Resolve Editing Toolkit](https://github.com/jongan69/resolve-editing-toolkit): Pre-release native editable caption and motion workflows for DaVinci Resolve.
+- [FL Studio MCP](https://github.com/jongan69/fl-studio-mcp): Contributions to a community fork for bounded local audio edits and comparison.
 
 ## Technical focus
 

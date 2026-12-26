@@ -150,14 +150,15 @@ Privacy-first decentralized dating app on Nostr with Tinder-quality UX and end-t
 - E2E encrypted messaging
 - Privacy-first architecture
 
-### Additional Contributions
-- `react-native-cloud-storage` — Cross-platform cloud storage
-- `mobileproof` — Mobile security tooling
-- `pocketsage` — Offline on-device AI agent with Llama 3.2
-- `PocketRoar` — Camera streaming stack with BLE/RTMP
-- `ListingOS` — AI-powered market listing builder
-- Expo Router auth/forms component libraries
-- Web3/NFT tooling & proofs of concept
+### Current public engineering
+
+- [PocketRoar Wired](https://github.com/jongan69/pocketroar-wired) — Camera-first Android livestreaming alpha; short physical Sony-to-Kick playback verified, release qualification pending.
+- [ClipCaptionAI](https://github.com/jongan69/ClipCaptionAI) — Rust-based local clipping, transcription and editable timeline handoff.
+- [MobileProof](https://github.com/jongan69/mobileproof) — Auditable React Native local smoke and end-to-end verification.
+- [Resolve Editing Toolkit](https://github.com/jongan69/resolve-editing-toolkit) — Pre-release native editable captions and motion presets.
+- [FL Studio MCP](https://github.com/jongan69/fl-studio-mcp) — Contributions to a community fork for local audio workflows.
+- [ListingOS archived prototype](https://github.com/jongan69/ListingOS-AI) — Earlier camera-first seller-agent case study, distinct from the current marketplace.
+
 
 ---
 

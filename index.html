@@ -119,11 +119,11 @@
         "creator": { "@id": "https://jongan.com/#person" }
       },
       {
-        "@type": "WebApplication",
+        "@type": "SoftwareSourceCode",
         "@id": "https://jongan.com/#project-listingos",
-        "name": "ListingOS",
-        "url": "https://listingos.expo.app/",
-        "description": "A camera-first AI seller demo for review-ready eBay listing drafts and comparable-backed pricing.",
+        "name": "ListingOS — archived seller workflow prototype",
+        "codeRepository": "https://github.com/jongan69/ListingOS-AI",
+        "description": "Archived camera-first seller-agent prototype for review-ready eBay listing drafts.",
         "creator": { "@id": "https://jongan.com/#person" }
       },
       {
@@ -292,23 +292,23 @@
             <ul class="meta-list">
               <li><strong>Role</strong> Sole developer</li>
               <li><strong>Surface</strong> Web · iOS · Android</li>
-              <li><strong>State</strong> Public demo</li>
+              <li><strong>State</strong> Archived prototype</li>
             </ul>
           </div>
           <div class="project-main">
             <p class="project-kicker">TypeScript · Expo · Cloudflare</p>
-            <h3><a class="project-title" href="https://listingos.expo.app/" target="_blank" rel="noopener">ListingOS</a></h3>
-            <p class="project-summary">A camera-first seller workflow that turns a few product photos into a review-ready eBay draft with generated details and comparable-backed pricing context.</p>
+            <h3>ListingOS — seller workflow case study</h3>
+            <p class="project-summary">A camera-first seller workflow prototype that turned product photos into review-ready eBay drafts with comparable-backed pricing context.</p>
             <div class="project-visual">
               <video class="contain" muted loop playsinline preload="metadata" poster="case-studies/listingos-poster.webp">
                 <source src="case-studies/listingos-anim.webm" type="video/webm">
                 <source src="case-studies/listingos-anim.mp4" type="video/mp4">
               </video>
             </div>
-            <p class="project-note">The public demo is intentionally non-mutating; fixed-price publishing was validated separately behind explicit seller approval.</p>
+            <p class="project-note">The clip documents the archived seller-agent prototype, not the current ListingOS Marketplace.</p>
             <div class="project-actions">
-              <a class="action" href="https://listingos.expo.app/" target="_blank" rel="noopener">Open demo</a>
-              <a class="action" href="https://github.com/jongan69/ListingOS-AI" target="_blank" rel="noopener">Source</a>
+              <a class="action" href="https://listingos.expo.app/" target="_blank" rel="noopener">Current marketplace</a>
+              <a class="action" href="https://github.com/jongan69/ListingOS-AI" target="_blank" rel="noopener">Archived prototype source</a>
             </div>
           </div>
         </article>
@@ -334,6 +334,20 @@
       <div class="archive" data-reveal>
         <a class="archive-link" href="https://jongan.com/YouTubeResearchAI/"><span>06</span><span>YouTubeResearchAI</span><span>Research pipeline ↗</span></a>
         <a class="archive-link" href="https://jongan.com/opendating-mobile/"><span>07</span><span>OpenDating Mobile</span><span>Privacy system ↗</span></a>
+      </div>
+      <div class="open-source" data-reveal>
+        <p class="eyebrow">Public engineering / current work</p>
+        <h3>Open-source systems.</h3>
+        <p>Source, documentation, and evidence of what works — with the limits made explicit.</p>
+        <!-- Safari removes list semantics on CSS grid/list-style:none; restore the native role. -->
+        <!-- [html-validate-disable-next no-redundant-role] -->
+        <ul class="open-source-grid" role="list">
+          <li><a href="https://github.com/jongan69/pocketroar-wired">PocketRoar Wired</a><span class="project-kicker">Android · native media · alpha</span><p>USB camera-to-phone livestreaming. Short Sony A6700-to-Kick playback is verified; release qualification is not complete.</p></li>
+          <li><a href="https://github.com/jongan69/ClipCaptionAI">ClipCaptionAI</a><span class="project-kicker">Rust · local media</span><p>A local clipping workbench with transcription, edit decisions and caption or editable timeline export.</p></li>
+          <li><a href="https://github.com/jongan69/mobileproof">MobileProof</a><span class="project-kicker">Expo · release verification</span><p>Auditable local smoke and end-to-end verification for React Native applications.</p></li>
+          <li><a href="https://github.com/jongan69/resolve-editing-toolkit">Resolve Editing Toolkit</a><span class="project-kicker">Python · Fusion · pre-release</span><p>Editable native captions, motion presets, and bounded DaVinci Resolve workflows.</p></li>
+          <li><a href="https://github.com/jongan69/fl-studio-mcp">FL Studio MCP</a><span class="project-kicker">Python · community fork</span><p>Contributions to a local bridge for bounded audio edits and evidence-based comparison.</p></li>
+        </ul>
       </div>
     </section>
 

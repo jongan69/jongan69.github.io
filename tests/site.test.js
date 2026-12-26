@@ -206,6 +206,31 @@ describe('portfolio experience contracts', () => {
   });
 });
 
+describe('current public engineering evidence', () => {
+  test('keeps human and machine-readable profiles linked to the same active public repositories', async () => {
+    const files = ['../index.html','../index.md','../llms.txt','../README.md'];
+    const texts = await Promise.all(files.map(path => readFile(new URL(path, import.meta.url), 'utf8')));
+    for (const name of ['pocketroar-wired','ClipCaptionAI','mobileproof','resolve-editing-toolkit','fl-studio-mcp']) {
+      for (const content of texts) expect(content).toContain('https://github.com/jongan69/' + name);
+    }
+    expect(texts[0]).toContain('<ul class="open-source-grid" role="list">');
+    expect(texts[0]).toContain('release qualification is not complete');
+    expect(texts[0]).toContain('community fork');
+  });
+
+  test('distinguishes archived ListingOS prototype from the current marketplace in all representations', async () => {
+    const [html, markdown, llms] = await Promise.all(['../index.html','../index.md','../llms.txt'].map(path => readFile(new URL(path, import.meta.url), 'utf8')));
+    const ld = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    const listing = ld['@graph'].find(v => v['@id'] === 'https://jongan.com/#project-listingos');
+    expect(listing).toMatchObject({'@type':'SoftwareSourceCode',codeRepository:'https://github.com/jongan69/ListingOS-AI'});
+    expect(listing).not.toHaveProperty('url');
+    expect(html).toContain('Archived prototype source');
+    expect(html).toContain('Current marketplace');
+    expect(markdown).toContain('separate product from this prototype');
+    expect(llms).toContain('distinct from the current marketplace');
+  });
+});
+
 describe('host and legacy route preservation', () => {
   test('publishes GitHub Pages from the same staged artifact as Vercel', async () => {
     const workflow = await readFile(new URL('../.github/workflows/static.yml', import.meta.url), 'utf8');
