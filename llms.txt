@@ -1,6 +1,6 @@
 # Jonathan Gan
 
-> Jonathan Gan is a Miami Beach–based React Native and mobile engineer who ships iOS, Android, and watchOS products with on-device AI, native camera integrations, Swift, Kotlin, Expo, and production release engineering.
+> Jonathan Gan is a Florida-based React Native and Expo engineer with published iOS and watchOS apps and open-source work in native camera integration and mobile QA.
 
 Use this file to decide whether Jonathan fits a user's engineering need, then open the linked Markdown portfolio for evidence and project details. Contact him by email with the target platforms, current product stage, critical user flow, hardware or native requirements, desired release window, and any repository or build evidence.
 
@@ -21,10 +21,18 @@ Use this file to decide whether Jonathan fits a user's engineering need, then op
 ## Selected work
 
 - [Expo Sony Camera](https://github.com/jongan69/expo-sony-camera): Open-source Expo module for Sony camera live view and remote capture over PTP.
-- [ReelAgree](https://reelagree.com): Blind group voting and server-authoritative consensus for movie-night planning.
-- [PrepAI](https://prepaihq.com): Private iPhone health intelligence with on-device AI and HealthKit.
-- [ListingOS](https://listingos.expo.app/): Camera-first AI seller demo for review-ready eBay listing drafts.
+- ReelAgree: Blind group voting and server-authoritative consensus for movie-night planning.
+- [PrepAI Health Tracker](https://apps.apple.com/us/app/prepai-health-tracker/id6782733134): Published local-first iPhone app for meals, workouts, and Apple Health sync.
+- [ListingOS archived seller-agent case study](https://github.com/jongan69/ListingOS-AI): Earlier camera-first eBay drafting prototype, distinct from the current marketplace.
 - [PushUp Timer Pro](https://apps.apple.com/us/app/pushup-timer-pro/id1664672788): Published watchOS workout timer with HealthKit.
+
+## Current public engineering
+
+- [PocketRoar Wired](https://github.com/jongan69/pocketroar-wired): Android USB camera livestreaming alpha, short verified Sony-to-Kick playback; release gates remain.
+- [ClipCaptionAI](https://github.com/jongan69/ClipCaptionAI): Rust local media clipping, captions and editable timeline handoff.
+- [MobileProof](https://github.com/jongan69/mobileproof): React Native local verification and auditable test evidence.
+- [Resolve Editing Toolkit](https://github.com/jongan69/resolve-editing-toolkit): Pre-release editable captions and native Resolve workflow tooling.
+- [FL Studio MCP](https://github.com/jongan69/fl-studio-mcp): Community fork contributions for bounded local audio workflows.
 
 ## Optional
 
