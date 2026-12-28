@@ -1475,3 +1475,42 @@ h1 {
     transform: none;
   }
 }
+
+/* Static professional inquiry page. No JavaScript or third-party resources needed. */
+.services-page .services-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-height: 4.5rem;
+  border-bottom: 1px solid var(--line);
+}
+.services-main { max-width: 1080px; padding-block: clamp(2.5rem, 6vw, 6rem); }
+.services-main h1 {
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  margin-block-end: 1.25rem;
+}
+.services-lead { max-width: 42rem; color: var(--mist); font-size: 1.15rem; }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1rem;
+  margin-block: 2rem 3rem;
+}
+.services-package {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: var(--ink-soft);
+  border: 1px solid var(--line-bright);
+}
+.services-package h2, .services-proof h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.15; }
+.services-package ul, .services-proof ul, .services-proof ol { padding-inline-start: 1.3rem; }
+.services-package li, .services-proof li { margin-block-end: 0.65rem; }
+.service-note { color: var(--mist); font-size: .95rem; margin-block-end: 1.5rem; }
+.services-package .action { margin-block-start: auto; align-self: flex-start; text-align: center; }
+.services-proof { border-top: 1px solid var(--line); padding-block: 2rem; max-width: 52rem; }
+.services-proof li a { color: var(--signal); text-decoration: underline; text-underline-offset: .18em; }
+.services-page a:focus-visible { outline: 2px solid var(--signal-bright); outline-offset: 4px; }
