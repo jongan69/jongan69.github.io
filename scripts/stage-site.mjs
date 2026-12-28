@@ -24,3 +24,5 @@ const bundle = await Bun.build({
 });
 if (!bundle.success) throw new AggregateError(bundle.logs, 'Failed to bundle site.js');
 await cp('case-studies', 'public/case-studies', { recursive: true });
+
+await cp('services', 'public/services', { recursive: true });
