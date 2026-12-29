@@ -1512,5 +1512,5 @@ h1 {
 .service-note { color: var(--mist); font-size: .95rem; margin-block-end: 1.5rem; }
 .services-package .action { margin-block-start: auto; align-self: flex-start; text-align: center; }
 .services-proof { border-top: 1px solid var(--line); padding-block: 2rem; max-width: 52rem; }
-.services-proof li a { color: var(--signal); text-decoration: underline; text-underline-offset: .18em; }
+.services-package li a, .services-proof li a { color: var(--signal); text-decoration: underline; text-underline-offset: .18em; }
 .services-page a:focus-visible { outline: 2px solid var(--signal-bright); outline-offset: 4px; }
